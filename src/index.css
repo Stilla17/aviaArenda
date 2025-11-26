@@ -1,5 +1,5 @@
 @import "tailwindcss";
-@plugin "daisyui";
+
 .divv {
   background-image: url('./assets/image 3 (1).png');
   background-repeat: no-repeat;
@@ -13,7 +13,7 @@
 }
 
 .yes {
-  background-color:#021A30;
+  background-color: #021A30;
 }
 
 .divvv {
@@ -22,17 +22,17 @@
 }
 
 .dade {
-  
-    background:
+
+  background:
     linear-gradient(#BED1DF 51.23%);
 }
 
 .hujjat {
-  background-color:#021A30;
+  background-color: #021A30;
 }
 
 .gta {
-  background-color:#021A30;
+  background-color: #021A30;
 }
 
 .div1 {
@@ -41,18 +41,17 @@
   background-position: center;
   background-size: cover;
   height: 500px;
-  background-color:#021A30;
+  background-color: #021A30;
 }
 
-.card{
-    background-image: url(./assets/icons/bg.svg);
-    background-repeat: no-repeat;
-    background-size: cover;
-    height: 100vh;
-    margin-top: 20px;
+.card {
+  background-image: url(./assets/icons/bg.svg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 100vh;
+  margin-top: 20px;
 }
 
-body{
-    background-color: #002444;
+body {
+  background-color: #002444;
 }
-

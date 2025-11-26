@@ -1,5 +1,4 @@
 {
-<<<<<<< HEAD
     "title": "Free‑Calculator",
     "text": "About us",
     "Uzb": "Services",
@@ -35,15 +34,9 @@
     "kop28" : "Confidentiality",
     "kop29" : "Transparent cost",
     "kop30" : "Departure on the day of order",
-    "kop31" : "Customer focus"
-
-
-
-
-=======
+    "kop31" : "Customer focus",
     "premium":"Premium service",
     "ssafety":"Safety",
     "key": "Our company specializes in organizing private flights worldwide. Today, Ajets serves hundreds of private and corporate clients. Our priority is our clients' comfort and safety, and our goal is to satisfy all their needs. Our extensive team is constantly improving to ensure our clients receive the best service and answer any questions.",
     "safety":"Safety Your safety is our priority. Our Security & Privacy Control department meticulously ensures compliance with all international aircraft safety standards and crew professionalism. Only aircraft and pilots with Argus/Wyvern certificates are permitted to fly."
->>>>>>> eca4e1f2b4fa073640f21537cda1b72516e42f36
 }

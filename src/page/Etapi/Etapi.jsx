@@ -7,7 +7,7 @@ import kliyent from './../../assets/icons/kliyent.svg'
 import sam from './../../assets/icons/sam.svg'
 import bgimage from '../../assets/icons/bg.svg'
 import zakaz from './../Zakaz/Zakaz.jsx';
-import { Link } from "react-router-dom";
+import { Link } from "react-router";
 
 
 const Etapi = () => {
