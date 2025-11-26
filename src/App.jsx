@@ -1,29 +1,16 @@
 import React from 'react'
-import Header from './Components/Header/Header'
-
-import About1 from './Components/About1/About1'
-import About from './Components/About/About'
-import Centre from './Components/Centre/Centre'
-import Sharq from './Components/Sharq/Sharq'
-import Boks from './Components/Boks/Boks'
-import Book from './Components/Book/Book'
-import AboutF from './Components/AboutF/AboutF'
-import Footer from './Components/Footer/Footer'
-
+import { BrowserRouter, Routes, Route } from "react-router-dom"
+import Etapi from './page/Etapi/Etapi.jsx'
+import Zakaz from './page/Zakaz/Zakaz.jsx'
 
 const App = () => {
   return (
-    <div>
-       <Header />
-       <About />
-       <About1 />
-       <Centre />
-       <Sharq />
-       <Boks />
-       <Book />
-       <AboutF />
-       <Footer />
-    </div>
+    <BrowserRouter>
+      <Routes>
+        <Route path="/" element={<Etapi />} />
+        <Route path="/zakaz" element={<Zakaz />} />
+      </Routes>
+    </BrowserRouter>
   )
 }
 
