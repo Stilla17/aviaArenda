@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+.card{
+    background-image: url(./assets/icons/bg.svg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+    margin-top: 20px;
+}
+
+body{
+    background-color: #002444;
+}
+
