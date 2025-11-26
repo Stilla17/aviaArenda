@@ -1,0 +1,45 @@
+@import "tailwindcss";
+@plugin "daisyui";
+.divv {
+  background-image: url('./assets/image 3 (1).png');
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  height: 700px;
+}
+
+.input {
+  padding: 17px 18px;
+}
+
+.yes {
+  background-color:#021A30;
+}
+
+.divvv {
+  background:
+    linear-gradient(326.99deg, #0C2849 36.22%, #377EBF 100.79%);
+}
+
+.dade {
+  
+    background:
+    linear-gradient(#BED1DF 51.23%);
+}
+
+.hujjat {
+  background-color:#021A30;
+}
+
+.gta {
+  background-color:#021A30;
+}
+
+.div1 {
+  background-image: url('./assets/Sunnat.png');
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  height: 500px;
+  background-color:#021A30;
+}
